@@ -29,8 +29,8 @@ Infrastructure components managed by Terraform:
 
 ### Prerequisites
 
-- [Your programming language and version]
-- [Your package manager]
+- Java
+- Maven
 - AWS CLI
 - Terraform
 
